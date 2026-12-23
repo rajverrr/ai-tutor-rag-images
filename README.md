@@ -6,6 +6,15 @@ No paid API keys required — everything runs locally on CPU or Apple Silicon GP
 
 ---
 
+## Demo Video (2:24, No Audio)
+
+[![Watch Live Demo Video](demo_thumbnail.png)](https://github.com/rajverrr/ai-tutor-rag-images/raw/main/demo_video_no_audio.mp4)
+
+- **Watch / Download:** [demo_video_no_audio.mp4](https://github.com/rajverrr/ai-tutor-rag-images/blob/main/demo_video_no_audio.mp4) ([direct MP4 stream](https://github.com/rajverrr/ai-tutor-rag-images/raw/main/demo_video_no_audio.mp4))
+- Shows live `Sound.pdf` upload (`14 pages, 52 chunks`), **School Bell** (`img_001`), **Vocal Cords** (`img_003`), **Compression & Rarefaction** (`img_005`), out-of-scope refusal, prompt-injection block (pre-LLM), `GET /images/{topicId}`, `/health`, and Swagger `/docs`.
+
+---
+
 ## 1. Overview & Quick Start (Local Run Steps)
 
 ### Prerequisites
